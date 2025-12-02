@@ -93,7 +93,7 @@ npm run deploy
 This command will:
 1. Build your project
 2. Deploy the `dist` folder to the `gh-pages` branch
-3. Your site will be available at: `https://YOUR_USERNAME.github.io/portfolio-gd/`
+3. Your site will be available at: `https://JediTheFighter.github.io/portfolio-gd/`
 
 ### Step 4: Configure GitHub Pages
 
@@ -103,7 +103,7 @@ This command will:
 4. Select branch: `gh-pages` and folder: `/ (root)`
 5. Click Save
 
-Your portfolio will be live at: `https://YOUR_USERNAME.github.io/portfolio-gd/`
+Your portfolio will be live at: `https://JediTheFighter.github.io/portfolio-gd/`
 
 ## Project Structure
 
