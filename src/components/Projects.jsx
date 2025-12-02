@@ -24,7 +24,7 @@ const Projects = ({ data }) => {
             <div className="terminal-header">project_{index + 1}.exe</div>
 
             <div className="project-content">
-              <h3 className="project-name glow-text">{project.displayName || project.name}</h3>
+              <h3 className="project-name">{project.displayName || project.name}</h3>
 
               <div className="project-meta">
                 {project.start?.year && (
@@ -41,7 +41,7 @@ const Projects = ({ data }) => {
                   {project.languages && project.languages.length > 0 && (
                     <div className="project-tech">
                       <div className="tech-label">
-                        <span className="glow-text">&gt;</span> Languages:
+                        <span className="accent-text">&gt;</span> Languages:
                       </div>
                       <div className="tech-tags">
                         {project.languages.map((lang, i) => (
@@ -56,7 +56,7 @@ const Projects = ({ data }) => {
                   {project.libraries && project.libraries.length > 0 && (
                     <div className="project-tech">
                       <div className="tech-label">
-                        <span className="glow-text">&gt;</span> Frameworks:
+                        <span className="accent-text">&gt;</span> Frameworks:
                       </div>
                       <div className="tech-tags">
                         {project.libraries.map((lib, i) => (
@@ -70,7 +70,7 @@ const Projects = ({ data }) => {
 
                   {project.roles && project.roles.length > 0 && (
                     <div className="project-roles">
-                      <span className="glow-text">&gt;</span> Role: {project.roles.join(', ')}
+                      <span className="accent-text">&gt;</span> Role: {project.roles.join(', ')}
                     </div>
                   )}
                 </div>
@@ -112,17 +112,6 @@ const Projects = ({ data }) => {
             </div>
           </div>
         ))}
-      </div>
-
-      <div className="projects-summary terminal-window">
-        <div className="terminal-header">projects_summary.log</div>
-        <div className="summary-content">
-          <span className="glow-text">&gt;</span> Total projects: <strong>{data.length}</strong>
-          <br />
-          <span className="glow-text">&gt;</span> Active projects: <strong>{data.filter(p => !p.end?.year).length}</strong>
-          <br />
-          <span className="glow-text">&gt;</span> Technologies used: <strong>{new Set(data.flatMap(p => p.languages || [])).size}+</strong>
-        </div>
       </div>
     </section>
   )

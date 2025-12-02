@@ -32,6 +32,10 @@
   font-size: 1rem;
 }
 
+.accent-text {
+  color: var(--accent-green);
+}
+
 .info-value {
   font-size: 1.1rem;
   color: var(--text-secondary);
@@ -164,34 +168,124 @@
 @media (max-width: 1024px) {
   .contact-content {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
 
   .contact-ascii {
     order: -1;
+    padding: 1rem 0;
   }
 
   .ascii-art {
-    font-size: 0.6rem;
+    font-size: 0.55rem;
   }
 }
 
 @media (max-width: 768px) {
+  .contact {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+
+  .contact-terminal {
+    padding: 1.5rem;
+  }
+
+  .contact-info {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
   .info-item {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.5rem;
+    margin-bottom: 1rem;
   }
 
   .info-label {
     min-width: auto;
+    font-size: 0.9rem;
+  }
+
+  .info-value {
+    font-size: 1rem;
+    word-break: break-word;
+  }
+
+  .social-links {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+  }
+
+  .links-title {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .social-card {
+    padding: 0.75rem;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem;
+  }
+
+  .social-arrow {
+    display: none;
+  }
+
+  .social-icon {
+    font-size: 1.5rem;
+  }
+
+  .social-network {
+    font-size: 1rem;
+  }
+
+  .social-username {
+    font-size: 0.85rem;
+  }
+
+  .contact-cta {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
   }
 
   .ascii-art {
-    font-size: 0.45rem;
+    font-size: 0.35rem;
   }
 
   .primary-cta {
     width: 100%;
     text-align: center;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-terminal {
+    padding: 1rem;
+  }
+
+  .info-label {
+    font-size: 0.85rem;
+  }
+
+  .info-value {
+    font-size: 0.95rem;
+  }
+
+  .ascii-art {
+    font-size: 0.3rem;
+    line-height: 1.1;
+  }
+
+  .social-card {
+    padding: 0.6rem;
+  }
+
+  .primary-cta {
+    padding: 0.875rem 1.25rem;
+    font-size: 0.95rem;
   }
 }

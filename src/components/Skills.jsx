@@ -29,7 +29,7 @@ const Skills = ({ data }) => {
 
             <div className="skill-content">
               <div className="skill-header">
-                <h3 className="skill-name glow-text">{skill.name}</h3>
+                <h3 className="skill-name">{skill.name}</h3>
                 <span className={`skill-level ${getLevelColor(skill.level)}`}>
                   {skill.level}
                 </span>
@@ -37,7 +37,7 @@ const Skills = ({ data }) => {
 
               <div className="skill-rating">
                 <div className="rating-label">
-                  <span className="glow-text">&gt;</span> Proficiency:
+                  <span className="accent-text">&gt;</span> Proficiency:
                 </div>
                 <div className="rating-bars">
                   {getRatingBars(skill.rating).map((filled, i) => (
@@ -52,45 +52,12 @@ const Skills = ({ data }) => {
 
               {skill.yearsOfExperience && (
                 <div className="skill-experience">
-                  <span className="glow-text">&gt;</span> Years: {skill.yearsOfExperience}
+                  <span className="accent-text">&gt;</span> Years: {skill.yearsOfExperience}
                 </div>
               )}
             </div>
           </div>
         ))}
-      </div>
-
-      <div className="skills-summary terminal-window">
-        <div className="terminal-header">skills_analysis.log</div>
-        <div className="summary-content">
-          <div className="analysis-item">
-            <span className="glow-text">&gt;</span> Total skills: <strong>{data.length}</strong>
-          </div>
-          <div className="analysis-item">
-            <span className="glow-text">&gt;</span> Expert level: <strong>{data.filter(s => s.level.toLowerCase() === 'expert').length}</strong>
-          </div>
-          <div className="analysis-item">
-            <span className="glow-text">&gt;</span> Advanced level: <strong>{data.filter(s => s.level.toLowerCase() === 'advanced').length}</strong>
-          </div>
-          <div className="analysis-item">
-            <span className="glow-text">&gt;</span> Average rating: <strong>{(data.reduce((acc, s) => acc + s.rating, 0) / data.length).toFixed(1)}/5</strong>
-          </div>
-        </div>
-
-        <div className="skill-categories">
-          <div className="category-header">
-            <span className="glow-text">&gt;</span> Primary expertise:
-          </div>
-          <div className="category-tags">
-            {data
-              .filter(s => s.rating >= 4)
-              .map((skill, i) => (
-                <span key={i} className="category-tag glow-border">
-                  {skill.name}
-                </span>
-              ))}
-          </div>
-        </div>
       </div>
     </section>
   )

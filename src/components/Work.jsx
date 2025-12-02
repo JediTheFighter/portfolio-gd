@@ -23,7 +23,7 @@ const Work = ({ data }) => {
               <div className="terminal-header">experience.log</div>
 
               <div className="job-header">
-                <h3 className="job-title glow-text">{job.position}</h3>
+                <h3 className="job-title">{job.position}</h3>
                 {job.isCurrentRole && (
                   <span className="current-badge">
                     <span className="badge-dot"></span> CURRENT
@@ -71,17 +71,6 @@ const Work = ({ data }) => {
             </div>
           </div>
         ))}
-      </div>
-
-      <div className="experience-summary terminal-window">
-        <div className="terminal-header">summary.txt</div>
-        <div className="summary-content">
-          <span className="glow-text">&gt;</span> Total companies worked: <strong>{data.length}</strong>
-          <br />
-          <span className="glow-text">&gt;</span> Currently employed: <strong>{data.some(job => job.isCurrentRole) ? 'Yes' : 'No'}</strong>
-          <br />
-          <span className="glow-text">&gt;</span> Career span: <strong>{data[data.length - 1].start.year} - {data[0].isCurrentRole ? 'Present' : data[0].end.year}</strong>
-        </div>
       </div>
     </section>
   )

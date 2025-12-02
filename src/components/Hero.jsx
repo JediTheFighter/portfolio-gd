@@ -4,6 +4,7 @@ import './Hero.css'
 const Hero = ({ data }) => {
   const [displayText, setDisplayText] = useState('')
   const [currentIndex, setCurrentIndex] = useState(0)
+  const [showScrollIndicator, setShowScrollIndicator] = useState(true)
   const fullText = `${data.label}`
 
   useEffect(() => {
@@ -15,6 +16,19 @@ const Hero = ({ data }) => {
       return () => clearTimeout(timeout)
     }
   }, [currentIndex, fullText])
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 100) {
+        setShowScrollIndicator(false)
+      } else {
+        setShowScrollIndicator(true)
+      }
+    }
+
+    window.addEventListener('scroll', handleScroll)
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
 
   return (
     <section id="home" className="hero fade-in">
@@ -36,15 +50,15 @@ const Hero = ({ data }) => {
             <div className="hero-stats">
               <div className="stat-item terminal-window">
                 <div className="stat-label">Years in Field</div>
-                <div className="stat-value glow-text">{Math.floor(data.yearsOfExperience / 365)}+</div>
+                <div className="stat-value">{Math.floor(data.yearsOfExperience / 365)}+</div>
               </div>
               <div className="stat-item terminal-window">
                 <div className="stat-label">Status</div>
-                <div className="stat-value glow-text">Available</div>
+                <div className="stat-value">Available</div>
               </div>
               <div className="stat-item terminal-window">
                 <div className="stat-label">Mode</div>
-                <div className="stat-value glow-text">Active</div>
+                <div className="stat-value">Active</div>
               </div>
             </div>
 
@@ -90,16 +104,18 @@ const Hero = ({ data }) => {
               </div>
             </div>
             <div className="image-caption">
-              <span className="glow-text">&gt;</span> Profile loaded successfully
+              <span className="accent-text">&gt;</span> Profile loaded successfully
             </div>
           </div>
         </div>
       </div>
 
-      <div className="scroll-indicator">
-        <span className="glow-text">↓</span>
-        <div className="scroll-text">scroll to explore</div>
-      </div>
+      {showScrollIndicator && (
+        <div className="scroll-indicator">
+          <span className="accent-text">↓</span>
+          <div className="scroll-text">scroll to explore</div>
+        </div>
+      )}
     </section>
   )
 }

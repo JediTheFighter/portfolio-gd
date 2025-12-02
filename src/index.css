@@ -12,10 +12,12 @@
   --matrix-green-light: #66ff88;
   --dark-bg: #0d0d0d;
   --darker-bg: #000000;
-  --terminal-border: #00ff4150;
-  --text-primary: #00ff41;
-  --text-secondary: #66ff88;
-  --text-muted: #008822;
+  --terminal-border: #00ff4130;
+  --text-primary: #ffffff;
+  --text-secondary: #d0d0d0;
+  --text-muted: #808080;
+  --accent-green: #00ff41;
+  --accent-green-muted: #00aa2a;
 }
 
 body {
@@ -94,7 +96,7 @@ body::before {
 
 .terminal-header::before {
   content: '> ';
-  color: var(--matrix-green);
+  color: var(--accent-green);
 }
 
 .blink {
@@ -164,15 +166,15 @@ body::before {
 }
 
 a {
-  color: var(--text-primary);
+  color: var(--accent-green);
   text-decoration: none;
   position: relative;
   transition: all 0.3s ease;
 }
 
 a:hover {
-  color: var(--text-secondary);
-  text-shadow: 0 0 5px var(--matrix-green);
+  color: var(--matrix-green-light);
+  text-shadow: none;
 }
 
 a::after {

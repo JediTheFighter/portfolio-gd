@@ -14,7 +14,7 @@ const Education = ({ education, certificates }) => {
       <div className="education-container">
         <div className="education-section">
           <h3 className="subsection-title">
-            <span className="glow-text">&gt;</span> Education
+            <span className="accent-text">&gt;</span> Education
           </h3>
 
           {education.map((edu, index) => (
@@ -22,7 +22,7 @@ const Education = ({ education, certificates }) => {
               <div className="terminal-header">degree.info</div>
 
               <div className="edu-content">
-                <h4 className="edu-degree glow-text">{edu.studyType}</h4>
+                <h4 className="edu-degree">{edu.studyType}</h4>
                 <div className="edu-field">{edu.area}</div>
 
                 <div className="edu-institution">
@@ -73,7 +73,7 @@ const Education = ({ education, certificates }) => {
 
         <div className="certificates-section">
           <h3 className="subsection-title">
-            <span className="glow-text">&gt;</span> Certifications
+            <span className="accent-text">&gt;</span> Certifications
           </h3>
 
           <div className="certificates-grid">
@@ -107,17 +107,6 @@ const Education = ({ education, certificates }) => {
               </div>
             ))}
           </div>
-        </div>
-      </div>
-
-      <div className="education-summary terminal-window">
-        <div className="terminal-header">summary.txt</div>
-        <div className="summary-content">
-          <span className="glow-text">&gt;</span> Total degrees: <strong>{education.length}</strong>
-          <br />
-          <span className="glow-text">&gt;</span> Certifications earned: <strong>{certificates.length}</strong>
-          <br />
-          <span className="glow-text">&gt;</span> Learning status: <strong>Continuous</strong>
         </div>
       </div>
     </section>

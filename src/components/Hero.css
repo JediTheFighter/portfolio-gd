@@ -22,12 +22,16 @@
 .hero-title {
   font-size: 1.5rem;
   margin-bottom: 2rem;
-  color: var(--text-secondary);
+  color: var(--text-primary);
 }
 
 .type-cursor {
-  color: var(--matrix-green);
+  color: var(--accent-green);
   margin-right: 0.5rem;
+}
+
+.accent-text {
+  color: var(--accent-green);
 }
 
 .hero-location {
@@ -61,6 +65,7 @@
 .stat-value {
   font-size: 1.8rem;
   font-weight: 700;
+  color: var(--accent-green);
 }
 
 .hero-links {
@@ -178,11 +183,13 @@
   transform: translateX(-50%);
   text-align: center;
   animation: bounce 2s infinite;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
 }
 
-.scroll-indicator .glow-text {
+.scroll-indicator .accent-text {
   font-size: 2rem;
   display: block;
+  color: var(--accent-green);
 }
 
 .scroll-text {
@@ -211,24 +218,122 @@
 }
 
 @media (max-width: 768px) {
+  .hero-terminal {
+    padding: 1.5rem;
+  }
+
   .hero-name {
-    font-size: 2.5rem;
+    font-size: 2rem;
   }
 
   .hero-title {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-location {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
   }
 
   .hero-stats {
     grid-template-columns: 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .stat-item {
+    padding: 0.75rem;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+  }
+
+  .stat-value {
+    font-size: 1.5rem;
+  }
+
+  .hero-links {
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .social-link {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
   }
 
   .hero-cta {
     flex-direction: column;
+    gap: 0.75rem;
   }
 
   .cta-button,
   .cta-button-secondary {
     width: 100%;
+    padding: 0.875rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .image-terminal {
+    padding: 1.25rem;
+  }
+
+  .image-caption {
+    font-size: 0.85rem;
+  }
+
+  .scroll-indicator {
+    bottom: 1rem;
+  }
+
+  .scroll-text {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-terminal {
+    padding: 1rem;
+  }
+
+  .hero-name {
+    font-size: 1.75rem;
+  }
+
+  .hero-title {
+    font-size: 1rem;
+  }
+
+  .hero-location {
+    font-size: 0.95rem;
+  }
+
+  .stat-item {
+    padding: 0.6rem;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+  }
+
+  .stat-value {
+    font-size: 1.3rem;
+  }
+
+  .social-link {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .cta-button,
+  .cta-button-secondary {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+  }
+
+  .image-terminal {
+    padding: 1rem;
   }
 }

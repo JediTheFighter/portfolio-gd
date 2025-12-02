@@ -68,6 +68,11 @@
 .job-title {
   font-size: 1.8rem;
   margin: 0;
+  color: var(--text-primary);
+}
+
+.accent-text {
+  color: var(--accent-green);
 }
 
 .current-badge {
@@ -181,14 +186,57 @@
   .timeline-item {
     grid-template-columns: 30px 1fr;
     gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .timeline-content {
+    padding: 1.5rem;
   }
 
   .job-title {
     font-size: 1.4rem;
   }
 
+  .job-company {
+    font-size: 1.1rem;
+  }
+
   .job-meta {
     flex-direction: column;
     gap: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .job-summary {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .current-badge {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .timeline-item {
+    grid-template-columns: 25px 1fr;
+    gap: 0.75rem;
+  }
+
+  .timeline-content {
+    padding: 1.25rem;
+  }
+
+  .job-title {
+    font-size: 1.25rem;
+  }
+
+  .job-company {
+    font-size: 1rem;
+  }
+
+  .job-meta {
+    font-size: 0.85rem;
   }
 }

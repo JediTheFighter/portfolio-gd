@@ -46,7 +46,7 @@ function App() {
       <nav className="nav-bar">
         <div className="nav-content">
           <div className="nav-logo">
-            <span className="glow-text">&gt;_</span> {resumeData.basics.name.split(' ')[0]}
+            <span className="accent-text">&gt;_</span> {resumeData.basics.name.split(' ')[0]}
           </div>
           <div className="nav-links">
             {['home', 'work', 'projects', 'skills', 'education', 'contact'].map(section => (
@@ -75,7 +75,7 @@ function App() {
       <footer className="footer">
         <div className="footer-content">
           <p>
-            <span className="glow-text">&gt;</span> System.out.println("Built with React");
+            <span className="accent-text">&gt;</span> System.out.println("Built with React");
             <span className="blink">_</span>
           </p>
           <p className="footer-year">© 2025 {resumeData.basics.name}</p>

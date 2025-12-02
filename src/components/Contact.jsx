@@ -11,19 +11,19 @@ const Contact = ({ data }) => {
 
           <div className="contact-info">
             <div className="info-item">
-              <span className="info-label glow-text">&gt; Email:</span>
+              <span className="info-label accent-text">&gt; Email:</span>
               <a href={`mailto:${data.email}`} className="info-value">
                 {data.email}
               </a>
             </div>
 
             <div className="info-item">
-              <span className="info-label glow-text">&gt; Location:</span>
+              <span className="info-label accent-text">&gt; Location:</span>
               <span className="info-value">{data.location.city}</span>
             </div>
 
             <div className="info-item">
-              <span className="info-label glow-text">&gt; Status:</span>
+              <span className="info-label accent-text">&gt; Status:</span>
               <span className="info-value status-active">
                 <span className="status-dot"></span> Available for opportunities
               </span>
@@ -32,7 +32,7 @@ const Contact = ({ data }) => {
 
           <div className="social-links">
             <div className="links-title">
-              <span className="glow-text">&gt;</span> Connect with me:
+              <span className="accent-text">&gt;</span> Connect with me:
             </div>
             <div className="links-grid">
               {data.profiles.map((profile, index) => (
