@@ -4,14 +4,12 @@ A Matrix-themed portfolio website built with React and Vite, showcasing professi
 
 ## Recent Updates (January 2025)
 
-✨ **Major Improvements:**
+**Major Improvements:**
 - **Profile Image Optimization**: Reduced image size by 60% for better content-to-image ratio
 - **Enhanced Project Descriptions**: Added detailed, professional descriptions for all projects
 - **Project Duration Display**: Automatic calculation and display of project timelines
 - **Improved Tech Stack Visualization**: Quick preview tags and organized technical details
 - **Better Information Architecture**: Progressive disclosure pattern with expandable details
-
-📄 See [CHANGES.md](./CHANGES.md) for detailed changelog and [VISUAL_CHANGES.md](./VISUAL_CHANGES.md) for visual comparisons.
 
 ## Features
 
