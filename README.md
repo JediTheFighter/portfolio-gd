@@ -2,6 +2,17 @@
 
 A Matrix-themed portfolio website built with React and Vite, showcasing professional experience, projects, skills, and education.
 
+## Recent Updates (January 2025)
+
+✨ **Major Improvements:**
+- **Profile Image Optimization**: Reduced image size by 60% for better content-to-image ratio
+- **Enhanced Project Descriptions**: Added detailed, professional descriptions for all projects
+- **Project Duration Display**: Automatic calculation and display of project timelines
+- **Improved Tech Stack Visualization**: Quick preview tags and organized technical details
+- **Better Information Architecture**: Progressive disclosure pattern with expandable details
+
+📄 See [CHANGES.md](./CHANGES.md) for detailed changelog and [VISUAL_CHANGES.md](./VISUAL_CHANGES.md) for visual comparisons.
+
 ## Features
 
 - Matrix-inspired geeky design with terminal aesthetics
@@ -18,6 +29,7 @@ A Matrix-themed portfolio website built with React and Vite, showcasing professi
 - Vite 7
 - CSS3 with custom animations
 - GitHub Pages for hosting
+- Responsive design with mobile-first approach
 
 ## Getting Started
 
@@ -137,6 +149,14 @@ To customize the portfolio with your own data:
 2. Update the `base` path in `vite.config.js` if your repository name is different
 3. Modify colors in `src/index.css` under `:root` variables
 4. Adjust the Matrix rain effect in `src/components/MatrixRain.jsx`
+5. Update project descriptions in `src/components/Projects.jsx` under `getEnhancedDescription()`
+
+### Key Customization Points
+
+- **Profile Image Size**: Adjust `max-width` and `max-height` in `src/components/Hero.css` (`.hero-image-container`)
+- **Grid Layout**: Modify `grid-template-columns` in `src/components/Hero.css` (`.hero-content`)
+- **Project Details**: Edit enhanced descriptions in `src/components/Projects.jsx`
+- **Color Theme**: Update CSS variables in `src/index.css`
 
 ## Available Scripts
 

@@ -1,591 +1,537 @@
 {
-    "basics": {
-        "name": "Gurudas A P",
-        "label": "Senior Mobile Developer ",
-        "image": "https://avatars.githubusercontent.com/u/22590163?v=4",
-        "email": "angadiparambilgurudas@gmail.com",
-        "url": "",
-        "location": {
-            "city": "Bengaluru"
-        },
-        "profiles": [
-            {
-                "network": "gitconnected",
-                "username": "jedithefighter",
-                "url": "https://gitconnected.com/jedithefighter"
-            },
-            {
-                "network": "GitHub",
-                "username": "JediTheFighter",
-                "url": "https://github.com/JediTheFighter"
-            },
-            {
-                "network": "LinkedIn",
-                "username": "https://www.linkedin.com/in/gurudas-ap-a18628136/",
-                "url": "https://linkedin.com/in/https://www.linkedin.com/in/gurudas-ap-a18628136/"
-            }
-        ],
-        "blog": "",
-        "yearsOfExperience": 2555,
-        "username": "jedithefighter",
-        "locationAsString": "Bengaluru",
-        "region": "Bengaluru",
-        "id": "db8c8abb-c8d8-41dc-b059-15f1374e03a9",
-        "followers": 0,
-        "following": 3,
-        "picture": "https://avatars.githubusercontent.com/u/22590163?v=4",
-        "website": ""
+  "basics": {
+    "name": "Gurudas A P",
+    "label": "Senior Mobile Developer ",
+    "image": "https://avatars.githubusercontent.com/u/22590163?v=4",
+    "email": "angadiparambilgurudas@gmail.com",
+    "url": "",
+    "location": {
+      "city": "Bengaluru"
     },
-    "work": [
-        {
-            "name": "CodeCraft Technologies Pvt Ltd",
-            "position": "Senior Engineer, Mobile Development",
-            "url": "https://www.codecrafttech.com/",
-            "startDate": "2022-02-01",
-            "summary": "",
-            "highlights": [],
-            "location": "Bengaluru",
-            "isCurrentRole": true,
-            "start": {
-                "year": 2022,
-                "month": 2
-            },
-            "end": {},
-            "company": "CodeCraft Technologies Pvt Ltd",
-            "website": "https://www.codecrafttech.com/"
-        },
-        {
-            "name": "Aufait Technologies",
-            "position": "Android Developer",
-            "url": "https://aufaittechnologies.com/",
-            "startDate": "2019-03-01",
-            "endDate": "2021-12-01",
-            "summary": "",
-            "highlights": [],
-            "location": "CyberPark , Calicut, Kerala",
-            "isCurrentRole": false,
-            "start": {
-                "year": 2019,
-                "month": 3
-            },
-            "end": {
-                "year": 2021,
-                "month": 12
-            },
-            "company": "Aufait Technologies",
-            "website": "https://aufaittechnologies.com/"
-        },
-        {
-            "name": "Solveez Infotech",
-            "position": "Junior Android Developer",
-            "url": "",
-            "startDate": "2018-09-01",
-            "endDate": "2019-02-01",
-            "summary": "",
-            "highlights": [],
-            "location": "",
-            "isCurrentRole": false,
-            "start": {
-                "year": 2018,
-                "month": 9
-            },
-            "end": {
-                "year": 2019,
-                "month": 2
-            },
-            "company": "Solveez Infotech",
-            "website": ""
-        },
-        {
-            "name": "Iroid Technologies",
-            "position": "Android Intern",
-            "url": "https://www.iroidtechnologies.com/",
-            "startDate": "2018-06-01",
-            "endDate": "2018-08-01",
-            "summary": "",
-            "highlights": [],
-            "location": "Kaloor, cochin",
-            "isCurrentRole": false,
-            "start": {
-                "year": 2018,
-                "month": 6
-            },
-            "end": {
-                "year": 2018,
-                "month": 8
-            },
-            "company": "Iroid Technologies",
-            "website": "https://www.iroidtechnologies.com/"
-        }
+    "profiles": [
+      {
+        "network": "gitconnected",
+        "username": "jedithefighter",
+        "url": "https://gitconnected.com/jedithefighter"
+      },
+      {
+        "network": "GitHub",
+        "username": "JediTheFighter",
+        "url": "https://github.com/JediTheFighter"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "https://www.linkedin.com/in/gurudas-ap-a18628136/",
+        "url": "https://linkedin.com/in/https://www.linkedin.com/in/gurudas-ap-a18628136/"
+      }
     ],
-    "volunteer": [],
-    "education": [
-        {
-            "institution": "Rajadhani Institute of Science and Technology, Palakkad",
-            "url": "https://rist-edu-in.business.site/",
-            "area": "Computer Science ",
-            "studyType": "Computer Science & Engineering",
-            "startDate": "2014-08-01",
-            "endDate": "2018-05-01",
-            "score": "7.66",
-            "courses": [],
-            "description": "",
-            "activities": "",
-            "start": {
-                "year": 2014,
-                "month": 8
-            },
-            "end": {
-                "year": 2018,
-                "month": 5
-            },
-            "website": "https://rist-edu-in.business.site/",
-            "gpa": "7.66"
-        }
-    ],
-    "awards": [],
-    "certificates": [
-        {
-            "name": " To-Do App with Jetpack Compose MVVM - Android Development",
-            "date": "2022-01-14",
-            "url": "https://www.udemy.com/certificate/UC-e28ea9f3-e183-4001-941c-f7ffac86acc0/",
-            "issuer": "Udemy ",
-            "summary": "",
-            "fullDate": {
-                "year": 2022,
-                "month": 1,
-                "day": 14
-            },
-            "website": "https://www.udemy.com/certificate/UC-e28ea9f3-e183-4001-941c-f7ffac86acc0/"
-        },
-        {
-            "name": "Data Structure Proficiency Test",
-            "date": "2022-01-19",
-            "url": "https://cutshort.io/certificate/61758",
-            "issuer": "CutShort",
-            "summary": "",
-            "fullDate": {
-                "year": 2022,
-                "month": 1,
-                "day": 19
-            },
-            "website": "https://cutshort.io/certificate/61758"
-        },
-        {
-            "name": "Java Skill Certificate",
-            "date": "2021-09-21",
-            "url": "https://cutshort.io/certificate/56763",
-            "issuer": "CutShort",
-            "summary": "",
-            "fullDate": {
-                "year": 2021,
-                "month": 9,
-                "day": 21
-            },
-            "website": "https://cutshort.io/certificate/56763"
-        },
-        {
-            "name": "Android Development Skill Certificate",
-            "date": "2021-08-11",
-            "url": "https://cutshort.io/certificate/53217",
-            "issuer": "CutShort",
-            "summary": "",
-            "fullDate": {
-                "year": 2021,
-                "month": 8,
-                "day": 11
-            },
-            "website": "https://cutshort.io/certificate/53217"
-        }
-    ],
-    "publications": [],
-    "skills": [
-        {
-            "name": "Android Development",
-            "level": "Advanced",
-            "keywords": [],
-            "rating": 4,
-            "yearsOfExperience": null
-        },
-        {
-            "name": "Kotlin",
-            "level": "Advanced",
-            "keywords": [],
-            "rating": 4,
-            "yearsOfExperience": null
-        },
-        {
-            "name": "Flutter",
-            "level": "Advanced",
-            "keywords": [],
-            "rating": 4,
-            "yearsOfExperience": null
-        },
-        {
-            "name": "Dart",
-            "level": "Expert",
-            "keywords": [],
-            "rating": 4,
-            "yearsOfExperience": null
-        },
-        {
-            "name": "React native",
-            "level": "Beginner",
-            "keywords": [],
-            "rating": 2,
-            "yearsOfExperience": null
-        },
-        {
-            "name": "java",
-            "level": "Advanced",
-            "keywords": [],
-            "rating": 4,
-            "yearsOfExperience": null
-        }
-    ],
-    "languages": [
-        {
-            "language": "English",
-            "fluency": "Fluent"
-        },
-        {
-            "language": "Malayalam",
-            "fluency": "Fluent"
-        }
-    ],
-    "interests": [
-        {
-            "name": "Gaming",
-            "keywords": []
-        },
-        {
-            "name": "Chess",
-            "keywords": []
-        }
-    ],
-    "references": [
-        {
-            "name": "Aruna M",
-            "reference": "contact:  9448857760"
-        }
-    ],
-    "projects": [
-        {
-            "name": "Maximizer Pro",
-            "description": "Belt Drive Recommendation Software for web & desktop users.",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "2025-01-03",
-            "endDate": "2025-05-15",
-            "url": "https://maxpro.continental-industry.com/",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "Maximizer Pro",
-            "website": "https://maxpro.continental-industry.com/",
-            "summary": "Belt Drive Recommendation Software for web & desktop users.",
-            "primaryLanguage": "",
-            "languages": [
-                "dart",
-                "flutter web"
-            ],
-            "libraries": [
-                "web",
-                "windows",
-                "Flutter"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": 2025,
-                "month": null,
-                "day": 3
-            },
-            "end": {
-                "year": 2025,
-                "month": 5,
-                "day": 15
-            },
-            "images": {},
-            "videos": {}
-        },
-        {
-            "name": "Consteed",
-            "description": "It is an app used for diagnosing lameness & track horse's fitness. App connects with devices which is linked to 4 hoofs of horse, then sync measurement data after horse is done with walk. Vet can analyze the measurement report & give verdict regarding lameness. App helps to track horse health, users can create horse profile & sync the reports to cloud.",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "2024-05-17",
-            "endDate": "2024-07-31",
-            "url": "",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "Consteed",
-            "website": "",
-            "summary": "It is an app used for diagnosing lameness & track horse's fitness. App connects with devices which is linked to 4 hoofs of horse, then sync measurement data after horse is done with walk. Vet can analyze the measurement report & give verdict regarding lameness. App helps to track horse health, users can create horse profile & sync the reports to cloud.",
-            "primaryLanguage": "",
-            "languages": [
-                "dart"
-            ],
-            "libraries": [
-                "Flutter"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": 2024,
-                "month": 5,
-                "day": 17
-            },
-            "end": {
-                "year": 2024,
-                "month": 7,
-                "day": 31
-            },
-            "images": {},
-            "videos": {}
-        },
-        {
-            "name": "Semnox Tablet POS",
-            "description": "Point of sale application developed in flutter from scratch. This application can be used in different industries. Optimised for Tablet devices. support various barcode readers, qr scanner, printers. Supports different kind of payments. supports different timezones.",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "",
-            "endDate": "",
-            "url": "",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "Semnox Tablet POS",
-            "website": "",
-            "summary": "Point of sale application developed in flutter from scratch. This application can be used in different industries. Optimised for Tablet devices. support various barcode readers, qr scanner, printers. Supports different kind of payments. supports different timezones.",
-            "primaryLanguage": "",
-            "languages": [
-                "Dart, kotlin, swift"
-            ],
-            "libraries": [
-                "Flutter"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": null,
-                "month": null,
-                "day": 1
-            },
-            "end": {
-                "year": null,
-                "month": 1,
-                "day": 1
-            },
-            "images": {},
-            "videos": {}
-        },
-        {
-            "name": "SmartBp",
-            "description": "SmartBP is a smarter way to manage your blood pressure.",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "2022-04-10",
-            "endDate": "2022-10-31",
-            "url": "https://play.google.com/store/apps/details?id=com.smartbloodpressure",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "SmartBp",
-            "website": "https://play.google.com/store/apps/details?id=com.smartbloodpressure",
-            "summary": "SmartBP is a smarter way to manage your blood pressure.",
-            "primaryLanguage": "",
-            "languages": [
-                "kotlin"
-            ],
-            "libraries": [
-                "Android"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": 2022,
-                "month": 4,
-                "day": 10
-            },
-            "end": {
-                "year": 2022,
-                "month": 10,
-                "day": 31
-            },
-            "images": {},
-            "videos": {}
-        },
-        {
-            "name": "Truecopy webzine",
-            "description": "Weekly magazine for keralites with many features.",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "",
-            "endDate": "",
-            "url": "https://play.google.com/store/apps/details?id=media.truecopy.app",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "Truecopy webzine",
-            "website": "https://play.google.com/store/apps/details?id=media.truecopy.app",
-            "summary": "Weekly magazine for keralites with many features.",
-            "primaryLanguage": "",
-            "languages": [
-                "Java",
-                "Kotlin"
-            ],
-            "libraries": [
-                "Android"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": null,
-                "month": null,
-                "day": null
-            },
-            "end": {
-                "year": null,
-                "month": null,
-                "day": null
-            },
-            "images": {},
-            "videos": {}
-        },
-        {
-            "name": "Daily Fresh ",
-            "description": "DailyFresh: Online Fresh meat and Fish in Qatar",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "",
-            "endDate": "",
-            "url": "https://play.google.com/store/apps/details?id=com.dailyfresh.app&hl=en_IN",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "Daily Fresh ",
-            "website": "https://play.google.com/store/apps/details?id=com.dailyfresh.app&hl=en_IN",
-            "summary": "DailyFresh: Online Fresh meat and Fish in Qatar",
-            "primaryLanguage": "",
-            "languages": [
-                "Java"
-            ],
-            "libraries": [
-                "Android"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": null,
-                "month": null,
-                "day": null
-            },
-            "end": {
-                "year": null,
-                "month": null,
-                "day": null
-            },
-            "images": {},
-            "videos": {}
-        },
-        {
-            "name": "E-yana",
-            "description": "Taxi Project",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "",
-            "endDate": "",
-            "url": "https://play.google.com/store/apps/details?id=com.eyana.passenger&hl=en_IN",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "E-yana",
-            "website": "https://play.google.com/store/apps/details?id=com.eyana.passenger&hl=en_IN",
-            "summary": "Taxi Project",
-            "primaryLanguage": "",
-            "languages": [
-                "Java"
-            ],
-            "libraries": [
-                "Android"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": null,
-                "month": null,
-                "day": null
-            },
-            "end": {
-                "year": null,
-                "month": null,
-                "day": null
-            },
-            "images": {},
-            "videos": {}
-        },
-        {
-            "name": "ENLone",
-            "description": "Monitoring software for tracking information from solar home energy system",
-            "highlights": [],
-            "keywords": [],
-            "startDate": "2025-05-17",
-            "endDate": "",
-            "url": "https://enlighten.enphaseenergy.com/",
-            "roles": [
-                "Developer"
-            ],
-            "entity": "Personal",
-            "type": "Application",
-            "displayName": "ENLone",
-            "website": "https://enlighten.enphaseenergy.com/",
-            "summary": "Monitoring software for tracking information from solar home energy system",
-            "primaryLanguage": "",
-            "languages": [
-                "dart"
-            ],
-            "libraries": [
-                "iOS",
-                "Flutter",
-                "Android"
-            ],
-            "githubUrl": "",
-            "repositoryUrl": "",
-            "start": {
-                "year": 2025,
-                "month": 5,
-                "day": 17
-            },
-            "end": {
-                "year": null,
-                "month": null,
-                "day": null
-            },
-            "images": {},
-            "videos": {}
-        }
-    ],
-    "meta": {
-        "canonical": "https://gitconnected.com/api/v1/portfolio/jedithefighter",
-        "version": "v1.0.0",
-        "lastModified": "2025-12-02T06:58:52.422Z",
-        "theme": "elegant",
-        "note": "This is a combined version of the standard JSON Resume and gitconnected extensions for maximum compatibility."
+    "blog": "",
+    "yearsOfExperience": 2555,
+    "username": "jedithefighter",
+    "locationAsString": "Bengaluru",
+    "region": "Bengaluru",
+    "id": "db8c8abb-c8d8-41dc-b059-15f1374e03a9",
+    "followers": 0,
+    "following": 3,
+    "picture": "https://avatars.githubusercontent.com/u/22590163?v=4",
+    "website": ""
+  },
+  "work": [
+    {
+      "name": "CodeCraft Technologies Pvt Ltd",
+      "position": "Senior Engineer, Mobile Development",
+      "url": "https://www.codecrafttech.com/",
+      "startDate": "2022-02-01",
+      "summary": "",
+      "highlights": [],
+      "location": "Bengaluru",
+      "isCurrentRole": true,
+      "start": {
+        "year": 2022,
+        "month": 2
+      },
+      "end": {},
+      "company": "CodeCraft Technologies Pvt Ltd",
+      "website": "https://www.codecrafttech.com/"
+    },
+    {
+      "name": "Aufait Technologies",
+      "position": "Android Developer",
+      "url": "https://aufaittechnologies.com/",
+      "startDate": "2019-03-01",
+      "endDate": "2021-12-01",
+      "summary": "",
+      "highlights": [],
+      "location": "CyberPark , Calicut, Kerala",
+      "isCurrentRole": false,
+      "start": {
+        "year": 2019,
+        "month": 3
+      },
+      "end": {
+        "year": 2021,
+        "month": 12
+      },
+      "company": "Aufait Technologies",
+      "website": "https://aufaittechnologies.com/"
+    },
+    {
+      "name": "Solveez Infotech",
+      "position": "Junior Android Developer",
+      "url": "",
+      "startDate": "2018-09-01",
+      "endDate": "2019-02-01",
+      "summary": "",
+      "highlights": [],
+      "location": "",
+      "isCurrentRole": false,
+      "start": {
+        "year": 2018,
+        "month": 9
+      },
+      "end": {
+        "year": 2019,
+        "month": 2
+      },
+      "company": "Solveez Infotech",
+      "website": ""
+    },
+    {
+      "name": "Iroid Technologies",
+      "position": "Android Intern",
+      "url": "https://www.iroidtechnologies.com/",
+      "startDate": "2018-06-01",
+      "endDate": "2018-08-01",
+      "summary": "",
+      "highlights": [],
+      "location": "Kaloor, cochin",
+      "isCurrentRole": false,
+      "start": {
+        "year": 2018,
+        "month": 6
+      },
+      "end": {
+        "year": 2018,
+        "month": 8
+      },
+      "company": "Iroid Technologies",
+      "website": "https://www.iroidtechnologies.com/"
     }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Rajadhani Institute of Science and Technology, Palakkad",
+      "url": "https://www.rist.edu.in/",
+      "area": "Computer Science ",
+      "studyType": "Computer Science & Engineering",
+      "startDate": "2014-08-01",
+      "endDate": "2018-05-01",
+      "score": "7.66",
+      "courses": [],
+      "description": "",
+      "activities": "",
+      "start": {
+        "year": 2014,
+        "month": 8
+      },
+      "end": {
+        "year": 2018,
+        "month": 5
+      },
+      "website": "https://www.rist.edu.in/",
+      "gpa": "7.66"
+    }
+  ],
+  "awards": [],
+  "certificates": [
+    {
+      "name": " To-Do App with Jetpack Compose MVVM - Android Development",
+      "date": "2022-01-14",
+      "url": "https://www.udemy.com/certificate/UC-e28ea9f3-e183-4001-941c-f7ffac86acc0/",
+      "issuer": "Udemy ",
+      "summary": "",
+      "fullDate": {
+        "year": 2022,
+        "month": 1,
+        "day": 14
+      },
+      "website": "https://www.udemy.com/certificate/UC-e28ea9f3-e183-4001-941c-f7ffac86acc0/"
+    },
+    {
+      "name": "Data Structure Proficiency Test",
+      "date": "2022-01-19",
+      "url": "https://cutshort.io/certificate/61758",
+      "issuer": "CutShort",
+      "summary": "",
+      "fullDate": {
+        "year": 2022,
+        "month": 1,
+        "day": 19
+      },
+      "website": "https://cutshort.io/certificate/61758"
+    },
+    {
+      "name": "Java Skill Certificate",
+      "date": "2021-09-21",
+      "url": "https://cutshort.io/certificate/56763",
+      "issuer": "CutShort",
+      "summary": "",
+      "fullDate": {
+        "year": 2021,
+        "month": 9,
+        "day": 21
+      },
+      "website": "https://cutshort.io/certificate/56763"
+    },
+    {
+      "name": "Android Development Skill Certificate",
+      "date": "2021-08-11",
+      "url": "https://cutshort.io/certificate/53217",
+      "issuer": "CutShort",
+      "summary": "",
+      "fullDate": {
+        "year": 2021,
+        "month": 8,
+        "day": 11
+      },
+      "website": "https://cutshort.io/certificate/53217"
+    }
+  ],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Android Development",
+      "level": "Advanced",
+      "keywords": [],
+      "rating": 4,
+      "yearsOfExperience": null
+    },
+    {
+      "name": "Kotlin",
+      "level": "Advanced",
+      "keywords": [],
+      "rating": 4,
+      "yearsOfExperience": null
+    },
+    {
+      "name": "Flutter",
+      "level": "Advanced",
+      "keywords": [],
+      "rating": 4,
+      "yearsOfExperience": null
+    },
+    {
+      "name": "Dart",
+      "level": "Expert",
+      "keywords": [],
+      "rating": 4,
+      "yearsOfExperience": null
+    },
+    {
+      "name": "React native",
+      "level": "Beginner",
+      "keywords": [],
+      "rating": 2,
+      "yearsOfExperience": null
+    },
+    {
+      "name": "java",
+      "level": "Advanced",
+      "keywords": [],
+      "rating": 4,
+      "yearsOfExperience": null
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Malayalam",
+      "fluency": "Fluent"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Gaming",
+      "keywords": []
+    },
+    {
+      "name": "Chess",
+      "keywords": []
+    }
+  ],
+  "references": [
+    {
+      "name": "Aruna M",
+      "reference": "contact:  9448857760"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ENLone",
+      "description": "Monitoring software for tracking information from solar home energy system",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "2025-05-17",
+      "endDate": "",
+      "url": "https://enlighten.enphaseenergy.com/",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "ENLone",
+      "website": "https://enlighten.enphaseenergy.com/",
+      "summary": "Monitoring software for tracking information from solar home energy system",
+      "primaryLanguage": "",
+      "languages": ["dart"],
+      "libraries": ["iOS", "Flutter", "Android"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": 2025,
+        "month": 5,
+        "day": 17
+      },
+      "end": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "images": {},
+      "videos": {}
+    },
+    {
+      "name": "Maximizer Pro",
+      "description": "Belt Drive Recommendation Software for web & desktop users.",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "2025-01-03",
+      "endDate": "2025-05-15",
+      "url": "https://maxpro.continental-industry.com/",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "Maximizer Pro",
+      "website": "https://maxpro.continental-industry.com/",
+      "summary": "Belt Drive Recommendation Software for web & desktop users.",
+      "primaryLanguage": "",
+      "languages": ["dart", "flutter web"],
+      "libraries": ["web", "windows", "Flutter"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": 2025,
+        "month": null,
+        "day": 3
+      },
+      "end": {
+        "year": 2025,
+        "month": 5,
+        "day": 15
+      },
+      "images": {},
+      "videos": {}
+    },
+    {
+      "name": "Consteed",
+      "description": "It is an app used for diagnosing lameness & track horse's fitness. App connects with devices which is linked to 4 hoofs of horse, then sync measurement data after horse is done with walk. Vet can analyze the measurement report & give verdict regarding lameness. App helps to track horse health, users can create horse profile & sync the reports to cloud.",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "2024-05-17",
+      "endDate": "2024-07-31",
+      "url": "",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "Consteed",
+      "website": "",
+      "summary": "It is an app used for diagnosing lameness & track horse's fitness. App connects with devices which is linked to 4 hoofs of horse, then sync measurement data after horse is done with walk. Vet can analyze the measurement report & give verdict regarding lameness. App helps to track horse health, users can create horse profile & sync the reports to cloud.",
+      "primaryLanguage": "",
+      "languages": ["dart"],
+      "libraries": ["Flutter"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": 2024,
+        "month": 5,
+        "day": 17
+      },
+      "end": {
+        "year": 2024,
+        "month": 7,
+        "day": 31
+      },
+      "images": {},
+      "videos": {}
+    },
+    {
+      "name": "Semnox Tablet POS",
+      "description": "Point of sale application developed in flutter from scratch. This application can be used in different industries. Optimised for Tablet devices. support various barcode readers, qr scanner, printers. Supports different kind of payments. supports different timezones.",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "",
+      "endDate": "",
+      "url": "",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "Semnox Tablet POS",
+      "website": "",
+      "summary": "Point of sale application developed in flutter from scratch. This application can be used in different industries. Optimised for Tablet devices. support various barcode readers, qr scanner, printers. Supports different kind of payments. supports different timezones.",
+      "primaryLanguage": "",
+      "languages": ["Dart, kotlin, swift"],
+      "libraries": ["Flutter"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": null,
+        "month": null,
+        "day": 1
+      },
+      "end": {
+        "year": null,
+        "month": 1,
+        "day": 1
+      },
+      "images": {},
+      "videos": {}
+    },
+    {
+      "name": "SmartBp",
+      "description": "SmartBP is a smarter way to manage your blood pressure.",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "2022-04-10",
+      "endDate": "2022-10-31",
+      "url": "https://play.google.com/store/apps/details?id=com.smartbloodpressure",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "SmartBp",
+      "website": "https://play.google.com/store/apps/details?id=com.smartbloodpressure",
+      "summary": "SmartBP is a smarter way to manage your blood pressure.",
+      "primaryLanguage": "",
+      "languages": ["kotlin"],
+      "libraries": ["Android"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": 2022,
+        "month": 4,
+        "day": 10
+      },
+      "end": {
+        "year": 2022,
+        "month": 10,
+        "day": 31
+      },
+      "images": {},
+      "videos": {}
+    },
+    {
+      "name": "Truecopy webzine",
+      "description": "Weekly magazine for keralites with many features.",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "",
+      "endDate": "",
+      "url": "https://play.google.com/store/apps/details?id=media.truecopy.app",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "Truecopy webzine",
+      "website": "https://play.google.com/store/apps/details?id=media.truecopy.app",
+      "summary": "Weekly magazine for keralites with many features.",
+      "primaryLanguage": "",
+      "languages": ["Java", "Kotlin"],
+      "libraries": ["Android"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "end": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "images": {},
+      "videos": {}
+    },
+    {
+      "name": "Daily Fresh ",
+      "description": "DailyFresh: Online Fresh meat and Fish in Qatar",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "",
+      "endDate": "",
+      "url": "",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "Daily Fresh ",
+      "website": "",
+      "summary": "DailyFresh: Online Fresh meat and Fish in Qatar",
+      "primaryLanguage": "",
+      "languages": ["Java"],
+      "libraries": ["Android"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "end": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "images": {},
+      "videos": {}
+    },
+    {
+      "name": "E-yana",
+      "description": "Taxi Project",
+      "highlights": [],
+      "keywords": [],
+      "startDate": "",
+      "endDate": "",
+      "url": "",
+      "roles": ["Developer"],
+      "entity": "Personal",
+      "type": "Application",
+      "displayName": "E-yana",
+      "website": "",
+      "summary": "Taxi Project",
+      "primaryLanguage": "",
+      "languages": ["Java"],
+      "libraries": ["Android"],
+      "githubUrl": "",
+      "repositoryUrl": "",
+      "start": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "end": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "images": {},
+      "videos": {}
+    }
+  ],
+  "meta": {
+    "canonical": "https://gitconnected.com/api/v1/portfolio/jedithefighter",
+    "version": "v1.0.0",
+    "lastModified": "2025-12-02T06:58:52.422Z",
+    "theme": "elegant",
+    "note": "This is a combined version of the standard JSON Resume and gitconnected extensions for maximum compatibility."
+  }
 }
